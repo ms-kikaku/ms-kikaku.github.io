@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勤怠管理｜M's企画</title>
+<meta name="description" content="勤怠管理は、M's企画が提供するAndroid向けの勤怠管理アプリです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F6F5; --surface:#FFFFFF; --ink:#1C2B2D; --sub:#56676A;
+  --line:#D5DEDC; --accent:#0E6B66; --shift:#0E6B66; --track:#E2E9E7;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#141B1C; --surface:#1C2526; --ink:#E6EEEC; --sub:#9DB0AE;
+    --line:#2E3B3C; --accent:#5CC2B9; --shift:#5CC2B9; --track:#263132; color-scheme:dark; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+  line-height:1.8;font-size:16px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+header{padding:4.5rem 0 3rem}
+.maker{color:var(--sub);font-size:.95rem;margin:0 0 .75rem}
+h1{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;
+  font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.2;margin:0 0 1.25rem;letter-spacing:.02em}
+.lead{font-size:1.1rem;margin:0;max-width:34em}
+/* 24時間のタイムライン：アプリの題材そのものを見出しの下に置く */
+.day{margin:2.75rem 0 0}
+.track{position:relative;height:14px;background:var(--track);border-radius:7px}
+.shift{position:absolute;top:0;bottom:0;left:37.5%;width:37.5%;background:var(--shift);border-radius:7px}
+.hours{display:flex;justify-content:space-between;font-size:.8rem;color:var(--sub);
+  margin-top:.4rem;font-variant-numeric:tabular-nums}
+.stamp{font-variant-numeric:tabular-nums;font-size:.95rem;margin-top:.5rem}
+main section{background:var(--surface);border:1px solid var(--line);border-radius:6px;
+  padding:1.75rem 1.5rem;margin:0 0 1.25rem}
+h2{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:1.3rem;margin:0 0 .75rem}
+ul{margin:.5rem 0 0;padding-left:1.25rem}
+li{margin:.25rem 0}
+p{margin:.5rem 0}
+footer{padding:2rem 0 3rem;color:var(--sub);font-size:.9rem}
+footer nav a{margin-right:1.25rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="maker">M's企画</p>
+    <h1>勤怠管理</h1>
+    <p class="lead">従業員の出勤・退勤をAndroid端末で記録し、日報や月ごとの勤怠をExcelファイルにまとめる勤怠管理アプリです。</p>
+    <div class="day" aria-hidden="true">
+      <div class="track"><div class="shift"></div></div>
+      <div class="hours"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+      <p class="stamp">出勤 9:00　退勤 18:00</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>できること</h2>
+      <ul>
+        <li>出勤・退勤・休憩時間の記録</li>
+        <li>打刻忘れなどの勤怠データの修正</li>
+        <li>従業員の登録・編集</li>
+        <li>日報（1日分）と勤怠（1か月分）のExcel出力</li>
+        <li>データの自動バックアップと復元</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Googleドライブの利用について</h2>
+      <p>本アプリは、利用者が連携したGoogleアカウントのGoogleドライブを、次の目的にだけ使用します。</p>
+      <ul>
+        <li>出力したExcelファイルを保存し、PCから確認できるようにするため</li>
+        <li>アプリのデータをバックアップし、端末の故障時などに復元するため</li>
+      </ul>
+      <p>本アプリがアクセスできるのは、本アプリが作成したファイルと、本アプリ専用のバックアップ領域だけです。ドライブ内のほかのファイルを読み取ったり変更したりすることはありません。</p>
+      <p>詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>M's企画<br>メール：<a href="mailto:masayasuita@gmail.com">masayasuita@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav><a href="privacy.html">プライバシーポリシー</a></nav>
+    <p>&copy; 2026 M's企画</p>
+  </footer>
+</div>
+</body>
+</html>
